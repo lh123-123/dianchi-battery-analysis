@@ -1,0 +1,5 @@
+cycle,charge_capacity_Ah,discharge_capacity_Ah,efficiency_pct,charge_energy_Wh,discharge_energy_Wh
+1.0,0.0,22.001,100.0,0.0,80.9285
+2.0,22.0219,22.0972,100.0,83.4382,81.298
+3.0,22.0961,22.1287,100.0,83.6947,81.3995
+4.0,22.1477,0.0,0.0,83.8788,0.0
